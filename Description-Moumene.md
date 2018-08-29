@@ -2,6 +2,12 @@ Application de co-voiturage pour étudiant
 
 L’application de co-voiturage sera spécialement faite pour les étudiants fréquentant un cégep. Chaque étudiant aura la possibilité de se créer un compte soit conducteur, soit passager. Chaque compte pourra définir un tarif désiré, la ville et le secteur où ils se situent, ce qui permettra des matchs personnalisés entre conducteur et passager.
 
+Membre de l'équipe
+* Maxime Chaussé
+* Samuel Laverdure
+* Gabriel Braun-Grenier
+* Maxime Young
+
 Fonctionnalités
 * Login / Log out
 * Chat entre le conducteur et le passager
