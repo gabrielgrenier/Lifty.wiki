@@ -1,3 +1,1 @@
-![MLD](https://i.imgur.com/AHJNEh6.jpg)
-
-Ne pas prendre en compte 
+![](https://i.imgur.com/KRd7H05.jpg)
