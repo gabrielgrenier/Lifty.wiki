@@ -1,1 +1,1 @@
-![MCD](https://imgur.com/a/OT3p13p)
+![MCD](https://i.imgur.com/fpWxttD.jpg)
