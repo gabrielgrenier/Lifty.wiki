@@ -1,25 +1,25 @@
 ## Récuperer le dossier Git
-1- copier le lien du dossier
-2- ouvrir git bash où vous voulez le dossier
+- copier le lien du dossier
+- ouvrir git bash où vous voulez le dossier
 
 ## Faire sa branche
-1- ouvrir git bash dans le projet
-2- git branche NOMBRANCHE
-3- git checkout NOMBRANCHE
+- ouvrir git bash dans le projet
+- git branche NOMBRANCHE
+- git checkout NOMBRANCHE
 
 ## Faire un commit et merge
-1- ouvrir git bash dans le projet
-2- S'ASSURER QUE VOUS ETES SUR VOTRE BRANCHE
-3- git add --a
-4- git commit -m "Description de ce que vous avez fait pas genre 'branche de gab' "
-5- git push origin NOMBRANCHE (merge dans votre propre branche)
+- ouvrir git bash dans le projet
+- S'ASSURER QUE VOUS ETES SUR VOTRE BRANCHE
+- git add --a
+- git commit -m "Description de ce que vous avez fait pas genre 'branche de gab' "
+- git push origin NOMBRANCHE (merge dans votre propre branche)
 
 ## Merge avec la branche master
-1- Aller sur le site
-2- faire un pull request
-3- s'assurer que le pull peut se faire
+- Aller sur le site
+- faire un pull request
+- s'assurer que le pull peut se faire
 
 ## Merge du master sur sa branche
-1- ouvrir bash
-2- s'assurer d'etre sur sa branche
-3- git merge origin master
+- ouvrir bash
+- s'assurer d'etre sur sa branche
+- git merge origin master
