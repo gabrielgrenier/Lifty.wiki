@@ -1,6 +1,7 @@
 ## Récuperer le dossier Git
 - copier le lien du dossier
 - ouvrir git bash où vous voulez le dossier
+- git clone LIEN_DU_DOSSIER
 
 ## Faire sa branche
 - ouvrir git bash dans le projet
