@@ -1,1 +1,1 @@
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/ZZ2BrIG"><a href="//imgur.com/ZZ2BrIG">Diagramme d&#39;inscription</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://i.imgur.com/CgCnkav.jpg)
