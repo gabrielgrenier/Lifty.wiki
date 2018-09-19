@@ -20,7 +20,7 @@
 - faire un pull request
 - s'assurer que le pull peut se faire
 
-## Merge du master sur sa branche
+## Merge du master sur sa branche (Updater sa branche avec les masters)
 - ouvrir bash
 - s'assurer d'etre sur sa branche
 - git merge origin master
