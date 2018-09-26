@@ -24,3 +24,6 @@
 - ouvrir bash
 - s'assurer d'etre sur sa branche
 - git merge origin master
+
+## Git à l'École !!!!! (Kelly)
+- export https_proxy=10.1.0.5:8080
