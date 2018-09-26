@@ -5,7 +5,7 @@
 
 ## Faire sa branche
 - ouvrir git bash dans le projet
-- git branche NOMBRANCHE
+- git branch NOMBRANCHE
 - git checkout NOMBRANCHE
 
 ## Faire un commit et merge
