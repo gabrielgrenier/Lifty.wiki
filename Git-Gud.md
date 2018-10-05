@@ -3,6 +3,10 @@
 - ouvrir git bash où vous voulez le dossier
 - git clone LIEN_DU_DOSSIER
 
+## S'identifier
+-git config --global user.name <votre nom entre “”>
+-git config --global user.email <votre email entre “”>
+
 ## Faire sa branche
 - ouvrir git bash dans le projet
 - git branch NOMBRANCHE
