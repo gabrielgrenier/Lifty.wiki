@@ -11,6 +11,7 @@
 - ouvrir git bash dans le projet
 - git branch NOMBRANCHE
 - git checkout NOMBRANCHE
+- git branch -d NOMBRANCHe
 
 ## Faire un commit et merge
 - ouvrir git bash dans le projet
